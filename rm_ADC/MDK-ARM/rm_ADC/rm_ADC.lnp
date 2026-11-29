@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"rm_adc\startup_stm32f103xb.o"
+"rm_adc\main.o"
+"rm_adc\gpio.o"
+"rm_adc\adc.o"
+"rm_adc\stm32f1xx_it.o"
+"rm_adc\stm32f1xx_hal_msp.o"
+"rm_adc\stm32f1xx_hal_gpio_ex.o"
+"rm_adc\stm32f1xx_hal_adc.o"
+"rm_adc\stm32f1xx_hal_adc_ex.o"
+"rm_adc\stm32f1xx_hal.o"
+"rm_adc\stm32f1xx_hal_rcc.o"
+"rm_adc\stm32f1xx_hal_rcc_ex.o"
+"rm_adc\stm32f1xx_hal_gpio.o"
+"rm_adc\stm32f1xx_hal_dma.o"
+"rm_adc\stm32f1xx_hal_cortex.o"
+"rm_adc\stm32f1xx_hal_pwr.o"
+"rm_adc\stm32f1xx_hal_flash.o"
+"rm_adc\stm32f1xx_hal_flash_ex.o"
+"rm_adc\stm32f1xx_hal_exti.o"
+"rm_adc\system_stm32f1xx.o"
+--strict --scatter "rm_ADC\rm_ADC.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "rm_ADC.map" -o rm_ADC\rm_ADC.axf
